@@ -22,7 +22,7 @@ _If anyone takes this code and makes it unfair again, or finds a way to use it u
 
 **What makes Thea different?**
 
-- **Zero PvP Cheating:** Battle canceling, swapping, and forced PvP wins have been completely removed. Anti-death protection is strictly limited to PvE content.
+- **Zero PvP Cheating:** Battle canceling, swapping, and forced PvP/Brawl/Asgard wins have been completely removed. Anti-death protection is strictly limited to PvE content.
 - **Clean & Safe Architecture:** Stripped of unverified third-party calls and built with proper asynchronous error handling and local IndexedDB caching.
 - **Offline Battle Simulator:** Uses the game's native engine locally to test team compositions, run inverse simulations, track post-battle HP/Energy states, and filter out already-used units (CoW, Raid, Brawl).
 - **Pure Quality of Life:** Keeps daily task automation (Dungeon pathing, Expeditions, Mail/Quest collection, Fragment hunting, and UI speedups) while respecting normal server timers.
