@@ -31,10 +31,6 @@ _If anyone takes this code and makes it unfair again, or finds a way to use it u
 - **Pure Quality of Life:** Keeps daily task automation (Dungeon pathing, Expeditions, Mail/Quest collection, Fragment hunting, and UI speedups) while respecting normal server timers.
 - **Clear indications:** You know exactly what remains to be done for the day, week, or during guild war, with three different color levels.
 
-**Note:** Nexters cannot be held responsible for how this is used, unless intentional. What matters is understanding how making players' PCs do the heavy lifting to save server costs—or opening up development possibilities like in World of Warcraft—gives players room to use the code while **staying within what their support guidelines actually say**, outside of _"Trying to gain an unfair advantage"_.
-
-Therefore, this should be seen as a project aimed at demonstrating that WoW addons wouldn't have had to suffer from all the restrictions put in place due to the abuse of a few who confuse **power with control** (like micromanaging a team to force out a project rather than simply leading as a project manager with a group—while still claiming the group manager is the one in control, even though the whole point lies in the difference between the two), which ended up making the code impractical or even illogical even for a simple Quality of Life addon.
-
 ## **Special Thanks & Credits**
 
 A huge thank you to **Google's AI (Gemini)**, who helped me like no one else could—starting from knowing nothing about modern Js to refactor and build this tool. Able to adapt to each people level, and at the initiative of some of the coolest parts of this script, like first draft of the **Hunt Fragments**, bright button designs, and css animations (which I still understand nothing).
