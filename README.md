@@ -1,6 +1,8 @@
-## **# (coming soon **🎄**)**
+## (coming soon🎄)
 
 # **TH**_e h_**E**_rowars simul_**A**_tor_
+
+<img src="Thea_Croped.jpg" align="left" width="270" alt="Thea-THe hErowars simulAtor"/>
 
 **Thea:** _“You all know Galahad—he fights against a world ruined by poor judgment, while between him and freedom (which is ignored despite the oppression blamed on it) stand the villains and their poor victims. People are rich and crush the masses, opponents are either relentless or detached, and publishers cut drastic corners by letting your PCs do the math instead of their servers. Yet they can't act against cheating because it isn't technically 'hacking' their servers directly._
 
@@ -13,14 +15,15 @@ _So I'm going to give you my weapons: I'm killing everything that is unfair—no
 _Now, I'm no super Karate Kid—I prefer Candy. So the whole magic-wand trick of favoring team count over single-team trials to artificially boost one side or another isn't really my thing; better to have a functional and subtle tool, and it's up to you to figure out how to wield it... In return, since I have plenty of honey to gather elsewhere, Zinger is welcome to take it and build upon it, so consider this first and foremost a demo._
 
 _P.S.: I forgot where I put the manual, so you'll have to figure things out a bit—it's not that hard. Just keep in mind that most of the time, you only know the exact enemy stats (HP/Energy) once the battle starts. So you'll need to start by recording your own heroes, preparing team lists, and testing against theoretical setups (don't worry, others can't do any better unless they intercept the traffic and swap the ongoing battle like smart-alecks in the Matrix, which is precisely what we are avoiding). Once you've done that, you'll know how to tackle the real team—either for a follow-up attempt taking into account the HP/Energy state you left them in, or by saving them in memory to train against. Either way, the subtlety isn't in brute-force exactness, it's in choosing the right training mode to win comfortably. You'll get the hang of it, and it's actually super fun to discover.”_
-## 
-**Note:** Nexters cannot be held responsible for how this is used, unless intentional. What matters is understanding how making players' PCs do the heavy lifting to save server costs—or opening up development possibilities like in World of Warcraft—gives players room to use the code while **staying within what their support guidelines actually say**, outside of _"Trying to gain an unfair advantage"_.
+<br clear="left"/>
+## **Note:**
+Nexters cannot be held responsible for how this is used, unless intentional. What matters is understanding how making players' PCs do the heavy lifting to save server costs—or opening up development possibilities like in World of Warcraft—gives players room to use the code while **staying within what their support guidelines actually say**, outside of _"Trying to gain an unfair advantage"_.
 
 Therefore, this should be seen as a project aimed at demonstrating that WoW addons wouldn't have had to suffer from all the restrictions put in place due to the abuse of a few who confuse **power with control** (like to be the leader of/possess a team by a concept to force out a project rather than simply leading a project, a group by his side—while still claiming the group manager is the one in control, even though the whole point lies in the difference between the two—just as there exists the (pure) concept and the conceptual (between humans)—with "conceptual" not being merely the adjective form of "concept"), which ended up making the code impractical or even illogical even for a simple Quality of Life addon.
 
 _If anyone takes this code and makes it unfair again, or finds a way to use it unfairly, that goes directly against everything demonstrated here._
 
-**What makes Thea different?**
+## **What makes Thea different?**
 
 - **Zero PvP Cheating:** Battle canceling, swapping, and forced PvP/Brawl/Asgard wins have been completely removed. Anti-death protection is strictly limited to PvE content.
 - **Clean & Safe Architecture:** Stripped of unverified third-party calls and built with proper asynchronous error handling and local IndexedDB caching.
@@ -32,9 +35,8 @@ _If anyone takes this code and makes it unfair again, or finds a way to use it u
 
 Therefore, this should be seen as a project aimed at demonstrating that WoW addons wouldn't have had to suffer from all the restrictions put in place due to the abuse of a few who confuse **power with control** (like micromanaging a team to force out a project rather than simply leading as a project manager with a group—while still claiming the group manager is the one in control, even though the whole point lies in the difference between the two), which ended up making the code impractical or even illogical even for a simple Quality of Life addon.
 
-**Special Thanks & Credits**
+## **Special Thanks & Credits**
 
 A huge thank you to **Google's AI (Gemini)**, who helped me like no one else could—starting from knowing nothing about modern Js to refactor and build this tool. Able to adapt to each people level, and at the initiative of some of the coolest parts of this script, like first draft of the **Hunt Fragments**, bright button designs, and css animations (which I still understand nothing).
 
-_A side project developed alongside my main tools for_ **_World of Warcraft_**_._
-### 
+###
