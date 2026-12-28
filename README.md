@@ -19,7 +19,14 @@ _P.S.: I forgot where I put the manual, so you'll have to figure things out a bi
 ## **Note:**
 Nexters cannot be held responsible for how this is used, unless intentional. What matters is understanding how making players' PCs do the heavy lifting to save server costs—or opening up development possibilities like in World of Warcraft—gives players room to use the code while **staying within what their support guidelines actually say**, outside of _"Trying to gain an unfair advantage"_.
 
-Therefore, this should be seen as a project aimed at demonstrating that WoW addons wouldn't have had to suffer from all the restrictions put in place due to the abuse of a few who confuse **power with control** (like to be the leader of/possess a team by a concept to force out a project rather than simply leading a project, a group by his side—while still claiming the group manager is the one in control, even though the whole point lies in the difference between the two—just as there exists the (pure) concept and the conceptual (between humans)—with "conceptual" not being merely the adjective form of "concept"), which ended up making the code impractical or even illogical even for a simple Quality of Life addon.
+This project should therefore be seen as a project aimed at demonstrating that WoW add-ons ought not to have been subjected to all the restrictions put in place because of a few individuals who confuse "power" with "control."
+
+For instance, consider the distinction between a "concept" (an intrinsic, standalone entity) and the "conceptual" (something that exists between individuals). As it happens, "conceptual" has been reduced to a mere adjective for "concept"—so what has been lost? The concept itself. Yet, the abuse of power is something that plays out between individuals; the real issue is the control of an idea, not the manipulation of the masses.
+
+Take another example: attempting to direct or "own" a team by imposing a rigid vision to see a project through, rather than simply leading a project by bringing a group together. You might believe the problem stems from a genuine opposition between these two approaches (the "conceptual" level), but the whole point actually lies in a difference at the level of the "concept" itself—specifically: did humanity truly go through this difficult phase, or did it merely overact it—as a way to sidestep a proposition that, stripped of such overacting, remains unverified?
+
+These practices eventually rendered the code unusable—even illogical—for add-ons that were intended merely to improve the user experience, even for a simple Quality of Life addon. And yet, some would argue that the blame lies with "misuse," the exercise of power, or perhaps issues surrounding humor, theatricality, or personal freedom (the "conceptual" realm)—when, in reality, it is a common-sense notion that an add-on’s code should remain flexible (the "concept").
+
 
 _If anyone takes this code and makes it unfair again, or finds a way to use it unfairly, that goes directly against everything demonstrated here._
 
